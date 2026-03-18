@@ -1,0 +1,71 @@
+# Binaries
+/bin/
+/build/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build artifacts
+*.a
+*.o
+
+# Go workspace / modules
+go.work
+go.work.sum
+
+# Dependency directories (if used manually)
+vendor/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage.out
+*.coverprofile
+
+# Debug
+__debug_bin
+
+# Temporary files
+tmp/
+temp/
+
+# Database files (if local)
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker (optional overrides)
+docker-compose.override.yml
+
+# Test cache
+.cache/
+
+# Air (live reload)
+.air/
+
+# Delve debugger
+dlv
+
+# Generated files
+*.generated.go
