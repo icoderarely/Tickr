@@ -63,6 +63,8 @@ docker-compose.override.yml
 
 # Air (live reload)
 .air/
+.air.toml
+.air/
 
 # Delve debugger
 dlv
